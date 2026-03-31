@@ -1,0 +1,221 @@
+
+
+
+
+
+
+
+.container-fluid {
+  display: flex;
+  align-items: center;
+}
+
+.navbar-brand {
+  flex: 1;
+}
+
+.navbar-collapse {
+  flex: 1;
+  display: flex;
+  justify-content: center;
+}
+
+
+
+.panier {
+  flex: 1;
+  display: flex;
+  justify-content: flex-end;
+}
+
+.panier span {
+  background: orange;
+  padding: 6px 12px;
+  border-radius: 20px;
+  color: white;
+}
+.hero{
+   display: flex;
+   justify-content: center;
+   align-items: center;
+   height: 110vh;
+}
+.hero img{
+    width: 500px;
+    margin-top: 40px;
+    
+}
+.new-comment{
+
+    list-style: none;
+    color: black;
+    font-weight: 500;
+    font-size: 18px;
+    display: absolute;
+    left: 50%;
+    text-align: center;
+    padding: 5px 10px;
+    margin-top: 70px;
+    margin-left: 400px;
+}
+
+.pull-comment{
+
+    list-style: none;
+    color: black;
+    font-weight: 500;
+    font-size: 18px;
+    display: absolute;
+    left: 50%;
+    text-align: center;
+    padding: 5px 10px;
+    margin-top: 70px;
+    margin-left: 400px;
+}
+.tshirt-comment{
+   list-style: none;
+    color: black;
+    font-weight: 500;
+    font-size: 18px;
+    display: absolute;
+    left: 50%;
+    text-align: center;
+    padding: 5px 10px;
+    margin-top: 50px;
+    margin-left: 400p
+}
+
+.jogging-comment{
+  
+list-style: none;
+    color: black;
+    font-weight: 500;
+    font-size: 18px;
+    display: absolute;
+    left: 50%;
+    text-align: center;
+    padding: 5px 10px;
+    margin-top: 110px;
+    margin-left: 400p}
+
+.Survetemt-comment{
+list-style: none;
+    color: black;
+    font-weight: 500;
+    font-size: 18px;
+    display: absolute;
+    left: 50%;
+    text-align: center;
+    padding: 5px 10px;
+    margin-top: 110px;
+    margin-left: 400p
+}
+.cards-container{
+  display: flex;
+    flex-wrap: wrap;
+  gap: 10px;            
+  justify-content: center;
+  align-items: center;
+}
+
+.card {
+  width: 18rem;
+}
+.card img{
+  width: 300px;
+}
+.nouveau-comment{
+  display: flex;
+  justify-content: center;
+  flex-direction: column;
+  align-items: center;
+}
+.pull-comment{
+  display: flex;
+  justify-content: center;
+  flex-direction: column;
+  align-items: center;
+}
+.jp-comment{
+   display: flex;
+  justify-content: center;
+  flex-direction: column;
+  align-items: center;
+}
+.footer{
+  background-color: #111;
+  color: white;
+  padding: 30px 20px;
+  border-radius: 10px;
+}
+.footer-container{
+  display: flex;
+  justify-content: space-around;
+  
+}
+.social-icons{
+  display: flex;
+  gap: 20px;
+  margin-top: 10px;
+}
+
+
+.box-contact{
+      background-color: #f3fdff;
+    padding:20px;
+    
+    width: 1500px;
+   height: 400px;
+  
+
+}
+.contact-comment{
+    display: flex;
+   justify-content: center;
+    flex-direction: column;
+    align-items: center;
+    margin-top: 20px;
+    margin-right:70px ;
+}
+
+@media (max-width: 760px){
+
+  .card{
+widh:70%;
+  }
+}
+
+.box-contact {
+  background-color: #f9f9f9;
+  padding: 40px 20px;
+  border-radius: 12px;
+  max-width: 500px;
+  margin: 20px auto;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+  text-align: center;
+  box-sizing: border-box;
+}
+
+
+
+
+
+
+
+
+@media screen and (max-width: 768px) {
+  .box-contact {
+    padding: 30px 15px;
+  }
+
+  
+}
+
+@media screen and (max-width: 480px) {
+  .box-contact {
+    padding: 20px 10px;
+  }
+
+
+
+}
